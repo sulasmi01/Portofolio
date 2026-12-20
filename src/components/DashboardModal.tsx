@@ -73,6 +73,17 @@ export function DashboardModal({ activeModal, onClose }: DashboardModalProps) {
                     Buka di Looker Studio
                   </a>
                 )}
+                {activeModal === 'research' && (
+                  <a
+                    href={RESEARCH_PROJECT.journalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-zinc-900 dark:bg-blue-600 px-3 py-2 text-xs font-medium text-white hover:bg-zinc-800 dark:hover:bg-blue-500 transition-colors whitespace-nowrap"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    Baca Jurnal
+                  </a>
+                )}
                 {activeModal === 'cv' && (
                   <a
                     href={PROFILE.cvUrl}
@@ -160,7 +171,15 @@ export function DashboardModal({ activeModal, onClose }: DashboardModalProps) {
 
                   <div className="border-t border-zinc-200 dark:border-zinc-800 pt-5 flex flex-wrap items-center justify-between gap-4 text-xs text-zinc-500 dark:text-zinc-400">
                     <span>{RESEARCH_PROJECT.tools}</span>
-                    <span>Penulis: {PROFILE.fullName}</span>
+                    <a
+                      href={RESEARCH_PROJECT.journalUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-medium text-blue-600 dark:text-blue-400 hover:underline whitespace-nowrap shrink-0"
+                    >
+                      Buka halaman jurnal
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
                   </div>
                 </div>
               )}

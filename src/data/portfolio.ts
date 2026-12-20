@@ -83,6 +83,8 @@ export const RESEARCH_PROJECT = {
     'Evaluasi performa klasifikasi sebagai bukti ketelitian analisis dan pemahaman pengolahan data.',
   ],
   tools: 'Python · Pengolahan Citra · Self-Supervised Learning',
+  journalUrl:
+    'https://ejurnal.stmik-budidarma.ac.id/index.php/jurikom/article/view/9794',
 };
 
 export const PROFILE: PortfolioProfile = {

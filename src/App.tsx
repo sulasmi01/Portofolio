@@ -519,14 +519,25 @@ export default function App() {
                         <span className="text-xs text-zinc-500 dark:text-zinc-400">
                           {RESEARCH_PROJECT.tools}
                         </span>
-                        <button
-                          type="button"
-                          onClick={() => setActiveModal('research')}
-                          className="inline-flex min-h-[40px] items-center gap-2 text-sm font-medium text-zinc-900 dark:text-zinc-100 hover:text-blue-600 dark:hover:text-blue-400 transition-colors whitespace-nowrap"
-                        >
-                          <BookOpen className="h-4 w-4" aria-hidden="true" />
-                          Lihat Detail Riset
-                        </button>
+                        <div className="flex flex-wrap items-center gap-3 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => setActiveModal('research')}
+                            className="inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-zinc-200 dark:border-zinc-700 px-3.5 py-2 text-xs font-medium text-zinc-800 dark:text-zinc-200 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors whitespace-nowrap"
+                          >
+                            <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+                            Lihat Detail Riset
+                          </button>
+                          <a
+                            href={RESEARCH_PROJECT.journalUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-zinc-900 dark:bg-blue-600 px-3.5 py-2 text-xs font-medium text-white hover:bg-zinc-800 dark:hover:bg-blue-500 transition-colors whitespace-nowrap"
+                          >
+                            Baca Jurnal
+                            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                          </a>
+                        </div>
                       </div>
                     </motion.article>
                   )}
