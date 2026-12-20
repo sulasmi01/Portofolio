@@ -59,11 +59,11 @@ export const DASHBOARD_PROJECT = {
   description:
     'Dashboard visualisasi data dan pelaporan operasional yang dirancang menggunakan Google Looker Studio untuk membantu pemantauan data secara terstruktur, cepat dibaca, dan mendukung pengambilan keputusan.',
   editUrl:
-    'https://datastudio.google.com/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/aJTFG/edit',
+    'https://datastudio.google.com/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/p_zhpqxb389d',
   embedUrl:
-    'https://lookerstudio.google.com/embed/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/aJTFG',
+    'https://datastudio.google.com/embed/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/p_zhpqxb389d',
   viewUrl:
-    'https://lookerstudio.google.com/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/aJTFG',
+    'https://datastudio.google.com/reporting/c0fe4754-e93b-4b32-9ea8-b65c00ad3a11/page/p_zhpqxb389d',
   tools: 'Looker Studio · Spreadsheet · Analisis Data',
 };
 
